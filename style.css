@@ -1,0 +1,79 @@
+/* Fonte bonita do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Fundo suave e centralização do conteúdo */
+body {
+    font-family: 'Poppins', sans-serif; /* Fonte leve e moderna */
+    background: linear-gradient(to top, #b7d5e5 0%, rgba(183,213,229,0) 80%); /* Degradê do azul para o transparente, de baixo pra cima */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Caixa principal do cálculo */
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Título azul bonito */
+h1 {
+    color: #0056b3;
+    margin-top: 0;
+}
+
+/* Espaço entre os campos */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Campos e botão ocupando toda a largura */
+input, button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+input {
+    margin-bottom: 10px;
+}
+
+/* Botão azul chamativo */
+button {
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Botão escurece ao passar o mouse */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Resultado aparece aqui em destaque */
+#resultado {
+    margin-top: 25px;
+    font-size: 1.1em;
+    color: #333;
+    font-weight: bold;
+}
